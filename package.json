@@ -66,7 +66,7 @@
     "js-yaml": "^4.1.0",
     "jszip": "^3.10.1",
     "lucide-react": "^0.446.0",
-    "next": "15.3.5",
+    "next": "15.3.8",
     "next-themes": "^0.3.0",
     "pdf-lib": "^1.17.1",
     "postcss": "^8.4.49",
